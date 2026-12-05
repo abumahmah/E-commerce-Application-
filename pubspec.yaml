@@ -1,0 +1,147 @@
+name: e_commerce_app
+description: "A comprehensive e-commerce mobile application built with Flutter."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+# ============================================================================
+# ENVIRONMENT CONFIGURATION
+# ============================================================================
+environment:
+  sdk: ^3.12.2
+
+# ============================================================================
+# DEPENDENCIES
+# ============================================================================
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # --- HTTP & Networking ---
+  http: ^1.1.0                         # HTTP client for API requests
+  url_launcher: ^6.1.12                # Launch URLs and handle deep linking
+  
+  # --- Localization & Formatting ---
+  intl: ^0.18.1                        # Internationalization and localization
+  
+  # --- Logging & Debugging ---
+  logger: ^1.2.0                       # Structured logging for debugging
+  
+  # --- UI & Styling ---
+  flutter_native_splash: ^2.4.8        # Native splash screen support
+  iconsax_flutter: ^1.0.1              # Iconsax icon library
+  cupertino_icons: ^1.0.8              # iOS-style Cupertino icons
+  smooth_page_indicator: ^2.0.1        # Animated page indicator for onboarding
+
+  # --- State Management ---
+  provider: ^6.0.5                     # ChangeNotifier-based state management
+  get: ^4.6.5                          # GetX state management and navigation
+  get_storage: ^2.1.0                  # Local persistent storage with GetX
+
+# ============================================================================
+# DEVELOPMENT DEPENDENCIES
+# ============================================================================
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0                # Linting rules for Flutter projects
+
+# ============================================================================
+# FLUTTER CONFIGURATION
+# ============================================================================
+flutter:
+
+  uses-material-design: true
+  
+  # --- Asset Configuration ---
+  # Add image assets, icons, and logos directories
+  assets:
+    - assets/images/
+    - assets/images/onboarding_images/
+    - assets/images/onboarding_images/animations/
+    - assets/logos/
+    - assets/logos/
+
+  # --- Font Configuration ---
+  # Montserrat font family with multiple weights and styles
+  fonts:
+    - family: Montserrat
+      fonts:
+        # Thin weight (100)
+        - asset: assets/fonts/Montserrat-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/Montserrat-ThinItalic.ttf
+          weight: 100
+          style: italic
+        
+        # Extra Light weight (200)
+        - asset: assets/fonts/Montserrat-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/Montserrat-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        
+        # Light weight (300)
+        - asset: assets/fonts/Montserrat-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Montserrat-LightItalic.ttf
+          weight: 300
+          style: italic
+        
+        # Regular weight (400)
+        - asset: assets/fonts/Montserrat-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Montserrat-Italic.ttf
+          weight: 400
+          style: italic
+        
+        # Medium weight (500)
+        - asset: assets/fonts/Montserrat-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Montserrat-MediumItalic.ttf
+          weight: 500
+          style: italic
+        
+        # Semi Bold weight (600)
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Montserrat-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        
+        # Bold weight (700)
+        - asset: assets/fonts/Montserrat-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Montserrat-BoldItalic.ttf
+          weight: 700
+          style: italic
+        
+        # Extra Bold weight (800)
+        - asset: assets/fonts/Montserrat-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Montserrat-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        
+        # Black weight (900)
+        - asset: assets/fonts/Montserrat-Black.ttf
+          weight: 900
+        - asset: assets/fonts/Montserrat-BlackItalic.ttf
+          weight: 900
+          style: italic
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#272727"
+  image: "assets/logos/splash screen logos/logo-tag-dark.png"
+  image_dark: "assets/logos/splash screen logos/logo-tag-light.png"
+
+  android_12:
+    color: "#FFFFFF"
+    color_dark: "#272727"
+    image: "assets/logos/splash screen logos/logo-tag-dark.png"
+    image_dark: "assets/logos/splash screen logos/logo-tag-light.png"
+
+  web: false
